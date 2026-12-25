@@ -1,0 +1,25 @@
+
+# Maven / Java
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
